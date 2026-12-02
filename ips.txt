@@ -1,21 +1,14 @@
-# Generated at 2026-12-01T08:09:18Z
+# Generated at 2026-12-02T14:42:19Z
 # Record types: ""A AAAA","
 
 cf.090227.xyz:
-104.18.38.97
-104.18.41.190
 104.21.71.249
-172.64.146.66
-172.64.149.159
 172.67.172.155
 2606:4700:3030::6815:47f9
 2606:4700:3034::ac43:ac9b
-2a06:98c1:3100::6812:29be
-2a06:98c1:310b::ac40:9242
 ;; UDP setup with 2606:4700:3030::6815:47f9#53(2606:4700:3030::6815:47f9) for cf.090227.xyz failed: network unreachable.
 ;; UDP setup with 2606:4700:3034::ac43:ac9b#53(2606:4700:3034::ac43:ac9b) for cf.090227.xyz failed: network unreachable.
 ;; communications error to 104.21.71.249#53: timed out
-;; communications error to 114.114.114.114#53: timed out
 ;; communications error to 172.67.172.155#53: timed out
 ;; communications error to 8.8.8.8#53: timed out
 
