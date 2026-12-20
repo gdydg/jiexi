@@ -1,5 +1,5 @@
 # cf.090227.xyz
-# Generated at 2026-12-19T20:43:09Z
+# Generated at 2026-12-20T20:55:34Z
 104.21.71.249
 172.67.172.155
 2606:4700:3030::6815:47f9
@@ -9,4 +9,3 @@
 ;; communications error to 104.21.71.249#53: timed out
 ;; communications error to 172.67.172.155#53: timed out
 ;; communications error to 8.8.8.8#53: timed out
-;; communications error to 9.9.9.9#53: timed out
